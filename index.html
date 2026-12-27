@@ -55,10 +55,10 @@ section{padding:56px 0}
 .masonry img{border-radius:10px;width:100%}
 .masonry figcaption{font-size:13px;color:var(--ink-soft);padding:8px 4px 2px;text-align:center}
 .accent-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.accent-grid img{border-radius:20px;border:1px solid var(--line)}
+.accent-grid img{border-radius:20px;border:1px solid var(--line);width:100%;max-height:460px;object-fit:cover}
 .accent-grid h2{font-size:30px;margin-bottom:14px}
 .accent-grid p{color:var(--ink-soft);font-size:16.5px}
-.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,360px));gap:20px;justify-content:center}
 .team-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;text-align:center}
 .team-card .ava{width:74px;height:74px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 14px;font-family:'IBM Plex Sans',sans-serif}
 .team-card h3{font-size:18px;margin-bottom:4px}
