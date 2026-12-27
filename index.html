@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦶</text></svg>">
+<title>Podostetic - студия подологии и ногтевого сервиса в Зеленограде | Маникюр, педикюр</title>
+<meta name="description" content="Podostetic - студия подологии и ногтевого сервиса в Зеленограде: маникюр, педикюр. Рейтинг 5,0 на Яндекс.Картах. Запись по телефону +7 (991) 753-85-87. Адрес: Зеленоград, 17-й микрорайон, ЖК «Жемчужина Зеленограда», 11.1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{ --ink:#2F3E46; --ink-soft:#52796F; --acc:#84A98C; --acc-deep:#52796F; --bg:#F4F9F4; --card:#FFFFFF; --line:#D8E2DC; --accent:#2F3E46 }
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+h1,h2,h3,.logo{font-family:'Rubik',serif}
+img{max-width:100%;display:block}
+a{color:var(--acc-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-weight:700;font-size:22px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .dot{width:34px;height:34px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center;font-size:17px;font-family:'IBM Plex Sans',sans-serif}
+.head nav{display:flex;gap:20px}
+.head nav a{text-decoration:none;color:var(--ink-soft);font-size:15px;font-weight:500}
+.head nav a:hover{color:var(--acc-deep)}
+.head .tel{font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:none;border-radius:14px;padding:13px 26px;font-size:16px;font-weight:600;font-family:'IBM Plex Sans',sans-serif;cursor:pointer;text-decoration:none;transition:all .2s;text-align:center}
+.btn:hover{opacity:.88}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;opacity:1}
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ink-soft)}
+.pill b{color:var(--acc-deep)}
+.hero h1{font-size:44px;line-height:1.15;margin:18px 0 16px}
+.hero p.lead{font-size:18px;color:var(--ink-soft);max-width:480px;margin-bottom:28px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{background:#fff;border:1px solid var(--line);border-radius:24px;padding:12px;max-width:400px;margin:0 auto}
+.hero-photo img{width:100%;height:auto;border-radius:16px}
+.hero-photo figcaption{text-align:center;font-size:13px;color:var(--ink-soft);padding-top:10px}
+section{padding:56px 0}
+.sec-title{text-align:center;font-size:32px;margin-bottom:10px}
+.sec-sub{text-align:center;color:var(--ink-soft);max-width:640px;margin:0 auto 40px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 22px}
+.svc .ico{width:52px;height:52px;border-radius:16px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:16px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{font-size:14.5px;color:var(--ink-soft)}
+.masonry{columns:3;column-gap:16px}
+.masonry figure{break-inside:avoid;margin-bottom:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px}
+.masonry img{border-radius:10px;width:100%}
+.masonry figcaption{font-size:13px;color:var(--ink-soft);padding:8px 4px 2px;text-align:center}
+.accent-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.accent-grid img{border-radius:20px;border:1px solid var(--line)}
+.accent-grid h2{font-size:30px;margin-bottom:14px}
+.accent-grid p{color:var(--ink-soft);font-size:16.5px}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.team-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;text-align:center}
+.team-card .ava{width:74px;height:74px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 14px;font-family:'IBM Plex Sans',sans-serif}
+.team-card h3{font-size:18px;margin-bottom:4px}
+.team-card p{font-size:14px;color:var(--ink-soft)}
+.price-note{max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;text-align:center;font-size:16.5px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.rev-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.rev-card .stars{color:var(--acc-deep);font-size:15px;letter-spacing:2px;margin-bottom:10px}
+.rev-card p{font-size:14.5px;color:var(--ink);margin-bottom:14px}
+.rev-card .who{font-size:13.5px;color:var(--ink-soft);font-weight:600}
+.rev-src{text-align:center;margin-top:24px;font-size:13.5px;color:var(--ink-soft)}
+.bk{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.bk-dots{display:flex;gap:8px;justify-content:center;margin-bottom:22px}
+.bk-step-dot{width:10px;height:10px;border-radius:50%;background:var(--line);transition:background .2s}
+.bk-step-dot.is-on{background:var(--acc-deep)}
+.bk-list{display:flex;flex-direction:column;gap:10px}
+.bk-svc,.bk-master{display:block;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15.5px;font-weight:600;color:var(--ink);cursor:pointer;font-family:'IBM Plex Sans',sans-serif}
+.bk-svc small,.bk-master small{display:block;font-weight:400;color:var(--ink-soft);font-size:13.5px;margin-top:2px}
+.bk-svc:hover,.bk-master:hover,.bk-svc.sel,.bk-master.sel{border-color:var(--acc-deep)}
+.bk-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px}
+.bk-day{min-width:64px;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 6px;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer;text-align:center;font-family:'IBM Plex Sans',sans-serif}
+.bk-day small{display:block;font-weight:400;color:var(--ink-soft);font-size:12px}
+.bk-day.sel{border-color:var(--acc-deep);background:#fff}
+.bk-slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk-slot{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:9px 4px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;font-family:'IBM Plex Sans',sans-serif}
+.bk-slot.sel{border-color:var(--acc-deep);background:#fff}
+.bk-slot.is-busy{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.bk-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.bk-summary{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px}
+.bk-summary b{display:block;margin-bottom:4px}
+.bk-field{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15.5px;font-family:'IBM Plex Sans',sans-serif;margin-bottom:10px;background:var(--bg);color:var(--ink)}
+.bk-ok{text-align:center;padding:20px 0}
+.bk-ok .big{font-size:52px;margin-bottom:10px}
+.bk-note{font-size:13px;color:var(--ink-soft);margin-top:14px}
+.faq{max-width:720px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq summary{padding:18px 22px;font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--acc-deep);font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 22px 18px;color:var(--ink-soft);font-size:15px}
+.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.cont-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.cont-card h3{font-size:22px;margin-bottom:16px}
+.cont-line{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.cont-line span{color:var(--ink-soft)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.socials a{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+.socials a:hover{border-color:var(--acc-deep)}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:13.5px;color:var(--ink-soft);text-align:center}
+.dock{display:none}
+.demo-flag{position:fixed;right:14px;bottom:14px;z-index:60;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;opacity:.75;font-family:'IBM Plex Sans',sans-serif}
+@media(max-width:900px){
+  .hero-grid,.accent-grid,.cont-grid{grid-template-columns:1fr;gap:28px}
+  .svc-grid,.team-grid,.rev-grid{grid-template-columns:1fr 1fr}
+  .masonry{columns:2}
+  .hero h1{font-size:34px}
+  .head nav{display:none}
+}
+@media(max-width:640px){
+  .svc-grid,.team-grid,.rev-grid{grid-template-columns:1fr}
+  .masonry{columns:1}
+  .hero h1{font-size:30px}
+  .sec-title{font-size:26px}
+  section{padding:40px 0}
+  .head .tel{font-size:14px}
+  .bk-slots{grid-template-columns:repeat(3,1fr)}
+  .dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:10px}
+  .demo-flag{bottom:calc(70px + env(safe-area-inset-bottom))}
+  .dock a{flex:1;text-align:center;padding:11px 0;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none}
+  .dock .d1{background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
+  .dock .d2{background:var(--accent);color:#fff}
+  body{padding-bottom:64px}
+}
+
+
+  .btn{border-radius:10px}
+  .svc,.hero-photo,.cont-card{border-radius:14px}
+  .hero{background:linear-gradient(180deg,#EDF5EF 0%,var(--bg) 100%)}
+  .pill b{color:var(--acc-deep)}
+  .hero h1 span{color:var(--acc-deep)}
+  .svc .ico{background:#E4EFE7;border-radius:10px}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top"><span class="dot">🦶</span>Podostetic</a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#works">Работы</a>
+      <a href="#team">Мастера</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#zapis">Запись</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="tel" href="tel:+79917538587">+7 (991) 753-85-87</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">★ <b>5,0</b> - 270 оценок на Яндекс.Картах</span>
+      <h1>Студия подологии <span>Podostetic</span><br>в Зеленограде</h1>
+      <p class="lead">Медицинский педикюр, решение проблемных ногтей и стоп. Даже если вас «на аркане надо тащить» - у нас спокойно, тактично и без боли.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#zapis">Записаться онлайн</a>
+        <a class="btn ghost" href="tel:+79917538587">Позвонить</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="студия подологии и ногтевого сервиса Podostetic в Зеленограде" width="960" height="1200">
+      <figcaption>Маникюр в студии Podostetic</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="sec-title">Что мы делаем</h2>
+    <p class="sec-sub">Подологическая помощь и ногтевой сервис - спокойно, стерильно, без боли</p>
+    <div class="svc-grid">
+      <div class="svc"><div class="ico">🩺</div><h3>Медицинский педикюр</h3><p>Аппаратная обработка стоп и пластины подологом - аккуратно и без дискомфорта</p></div>
+      <div class="svc"><div class="ico">🦶</div><h3>Вросший ноготь</h3><p>Коррекция и обработка вросших и повреждённых ногтей: «профессионально, тактично и главное - эффективно»</p></div>
+      <div class="svc"><div class="ico">🔍</div><h3>Стержневые мозоли</h3><p>Безболезненное удаление мозолей и натоптышей - «Анна оказалась настоящим волшебником»</p></div>
+      <div class="svc"><div class="ico">💅</div><h3>Маникюр</h3><p>Классический и мужской ногтевой сервис - стерильно, инструменты в крафт-пакетах</p></div>
+      <div class="svc"><div class="ico">♿</div><h3>Доступная среда</h3><p>Кресло и вход для гостей с ограниченной мобильностью - поможем устроиться без ходунков</p></div>
+      <div class="svc"><div class="ico">🎓</div><h3>Обучение</h3><p>Авторские курсы для мастеров подологического ухода</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="works" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="sec-title">Наши работы</h2>
+    <p class="sec-sub">Работы из нашей галереи на Яндекс.Картах</p>
+    <div class="masonry">
+      <figure><img src="assets/g1.jpg" alt="Работа мастеров Podostetic - фото 1" loading="lazy"><figcaption>Маникюр в Podostetic</figcaption></figure>
+      <figure><img src="assets/g2.jpg" alt="Работа мастеров Podostetic - фото 2" loading="lazy"><figcaption>Медицинский педикюр</figcaption></figure>
+      <figure><img src="assets/g3.jpg" alt="Работа мастеров Podostetic - фото 3" loading="lazy"><figcaption>Педикюр с покрытием</figcaption></figure>
+      <figure><img src="assets/g4.jpg" alt="Работа мастеров Podostetic - фото 4" loading="lazy"><figcaption>Арт-дизайн</figcaption></figure>
+      <figure><img src="assets/g5.jpg" alt="Работа мастеров Podostetic - фото 5" loading="lazy"><figcaption>Дизайн «леопард»</figcaption></figure>
+      <figure><img src="assets/g6.jpg" alt="Работа мастеров Podostetic - фото 6" loading="lazy"><figcaption>Нежный зимний маникюр</figcaption></figure>
+      <figure><img src="assets/g7.jpg" alt="Работа мастеров Podostetic - фото 7" loading="lazy"><figcaption>Работа подолога: до и после</figcaption></figure>
+      <figure><img src="assets/g8.jpg" alt="Работа мастеров Podostetic - фото 8" loading="lazy"><figcaption>Маникюр с фольгой</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap accent-grid">
+    <div>
+      <h2>Медицинский подход</h2>
+      <p>Это не «салонный» педикюр, а забота о здоровье стоп: стержневые мозоли, вросшие ногти, проблемная пластина. Мастера работают в перчатках, всё стерильно, инструменты - в крафт-пакетах. Клиенты отмечают: даже болезненные процедуры проходят спокойно, «всё детально объясняют».</p>
+      <p style="margin-top:22px"><a class="btn" href="#zapis">Записаться</a></p>
+    </div>
+    <figure class="hero-photo" style="max-width:100%">
+      <img src="assets/accent.jpg" alt="Кабинет подолога Podostetic" loading="lazy">
+      <figcaption>Кабинет подолога Podostetic</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="team" style="padding-top:20px">
+  <div class="wrap">
+    <h2 class="sec-title">Наши мастера</h2>
+    <p class="sec-sub">Мастера, которым доверяют самое сложное</p>
+    <div class="team-grid">
+      <div class="team-card"><div class="ava">А</div><h3>Анна Работалова</h3><p>Подолог</p></div>
+      <div class="team-card"><div class="ava">Д</div><h3>Дарья</h3><p>Мастер маникюра</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="price" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="sec-title">Стоимость</h2>
+    <p class="sec-sub">Честные цены - без сюрпризов на месте</p>
+    <div class="price-note">
+      <p>Стоимость зависит от задачи: медицинский педикюр, коррекция вросшего ногтя и удаление мозолей оцениваются мастером после осмотра. Назовём точную цену по телефону <a href="tel:+79917538587"><b>+7 (991) 753-85-87</b></a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="sec-title">Отзывы на Яндекс.Картах</h2>
+    <p class="sec-sub">Что пишут гости на Яндекс.Картах - 5,0 из 5 по 270 оценкам</p>
+    <div class="rev-grid">
+      <div class="rev-card"><div class="stars">★★★★★</div><p>«Привозила маму на инвалидной коляске, переживала, что не сможем пересадить на педикюрное кресло, - в итоге всё получилось. Девчонки, которые работают, очень внимательные, отзывчивые.»</p><div class="who">Эльвира Князева - Яндекс.Карты</div></div>
+      <div class="rev-card"><div class="stars">★★★★★</div><p>«Профессионально, тактично, и главное - эффективно! Обработка вросшего ногтя, зачистка повреждённой пластины, просто педикюр - всё очень хорошо. Тот случай, когда мужчин на аркане надо тащить на такие процедуры - здесь разве что попросятся ещё.»</p><div class="who">Мария - Яндекс.Карты</div></div>
+      <div class="rev-card"><div class="stars">★★★★★</div><p>«Обратилась к Анне с болезненной стержневой мозолью на пальце ноги. Ожидала самого худшего, но Анна оказалась настоящим волшебником! Весь сеанс прошёл в спокойной обстановке, всё детально объясняла.»</p><div class="who">Юлия Б. - Яндекс.Карты</div></div>
+    </div>
+    <p class="rev-src">Все отзывы - с карточки салона на Яндекс.Картах</p>
+  </div>
+</section>
+
+<section id="zapis" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="sec-title">Онлайн-запись</h2>
+    <p class="sec-sub">Выберите услугу, мастера и удобное время - перезвоним и подтвердим запись</p>
+    <div class="bk">
+      <div class="bk-dots">
+        <span class="bk-step-dot is-on" data-s="1"></span><span class="bk-step-dot" data-s="2"></span><span class="bk-step-dot" data-s="3"></span><span class="bk-step-dot" data-s="4"></span>
+      </div>
+      <div data-step="1" id="bk-step-1">
+        <div class="bk-list" id="bkSvcList"></div>
+      </div>
+      <div data-step="2" id="bk-step-2" hidden>
+        <div class="bk-list" id="bkMasterList"></div>
+        <div class="bk-nav"><button class="btn ghost" id="bkBack2">Назад</button><span></span></div>
+      </div>
+      <div data-step="3" id="bk-step-3" hidden>
+        <div class="bk-days" id="bkDayList"></div>
+        <div id="bkSlotsWrap"><p style="text-align:center;color:var(--ink-soft)">Выберите день</p></div>
+        <div class="bk-nav"><button class="btn ghost" id="bkBack3">Назад</button><span></span></div>
+      </div>
+      <div data-step="4" id="bk-step-4" hidden>
+        <div class="bk-summary" id="bkSummary"></div>
+        <div style="margin-top:20px"><input class="bk-field" id="bkName" placeholder="Ваше имя"><input class="bk-field" id="bkPhone" placeholder="Телефон +7 ..."></div>
+        <div class="bk-nav"><button class="btn ghost" id="bkBack4">Назад</button><button class="btn" id="bkConfirm">Записаться</button></div>
+      </div>
+      <div data-step="5" id="bk-step-5" hidden>
+        <div class="bk-ok"><div class="big">💅</div><h3 style="font-size:24px;margin-bottom:10px">Вы записаны!</h3><p id="bkDoneText" style="color:var(--ink-soft)"></p><p class="bk-note">Это демо-страница записи - заявка никуда не отправляется.</p><div class="bk-nav" style="justify-content:center"><button class="btn ghost" id="bkAgain">Новая запись</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">Частые вопросы</h2>
+    <p class="sec-sub">Собрали то, о чём спрашивают чаще всего</p>
+    <div class="faq">
+      <details><summary>Нужна ли предварительная запись?</summary><p>Да, мы работаем по записи - так вы не ждёте в очереди, а мастер готовит инструменты к вашему визиту. Записаться можно онлайн на этой странице или по телефону.</p></details>
+      <details><summary>Больно ли удалять вросший ноготь?</summary><p>Нет. Работаем аппаратом на безопасных оборотах, при необходимости используем обезболивание. Клиенты отмечают, что процедура проходит спокойнее, чем ожидалось.</p></details>
+      <details><summary>Принимаете ли гостей с ограниченной мобильностью?</summary><p>Да: у нас удобный вход, помещение доступно для кресел-колясок, а педикюрное кресло позволяет принять гостя без пересаживания.</p></details>
+      <details><summary>Можно ли прийти с собакой?</summary><p>Да, мы рады гостям с питомцами - сообщите об этом при записи.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <div class="wrap">
+    <h2 class="sec-title">Контакты</h2>
+    <p class="sec-sub">Мы в Зеленограде - приходите знакомиться</p>
+    <div class="cont-grid">
+      <div class="cont-card">
+        <h3>Podostetic - студия подологии и ногтевого сервиса</h3>
+        <div class="cont-line"><span>Адрес</span><b>Зеленоград, 17-й микрорайон, ЖК «Жемчужина Зеленограда», 11.1</b></div>
+        <div class="cont-line"><span>Телефон</span><b><a href="tel:+79917538587">+7 (991) 753-85-87</a></b></div>
+        <div class="cont-line"><span>Часы работы</span><b>пн, вт, вс: 10:00-20:00</b></div>
+        <div class="cont-line"><span>Рейтинг</span><b>5,0 (Яндекс.Карты)</b></div>
+        <div class="socials">
+          <a href="https://vk.ru/podosteticzel" target="_blank" rel="noopener">ВКонтакте</a>
+          <a href="https://wa.me/79917538587" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://t.me/+79917538587" target="_blank" rel="noopener">Telegram</a>
+        </div>
+        <p style="text-align:center;margin-top:18px"><a class="btn" href="https://yandex.ru/maps/org/podostetic/127233260497/" target="_blank" rel="noopener">Построить маршрут</a></p>
+      </div>
+      <div>
+        <div class="masonry" style="columns:2">
+          <figure><img src="assets/in1.jpg" alt="Интерьер Podostetic - фото 1" loading="lazy"><figcaption>Вход в студию Podostetic</figcaption></figure>
+          <figure><img src="assets/in2.jpg" alt="Интерьер Podostetic - фото 2" loading="lazy"><figcaption>Процедура в кресле с доступностью для всех гостей</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Podostetic - студия подологии и ногтевого сервиса в Зеленограде. Демо-сайт, сделан по данным карточки Яндекс.Карт для показа владельцу салона.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="d1" href="tel:+79917538587">Позвонить</a>
+  <a class="d2" href="#zapis">Записаться</a>
+</div>
+<div class="demo-flag">демо</div>
+
+<script>
+var SERVICES=[{"id": 1, "name": "Медицинский педикюр", "desc": "Аппаратная обработка стоп и пластины", "price": "цена по телефону"}, {"id": 2, "name": "Вросший ноготь", "desc": "Коррекция и обработка", "price": "цена по телефону"}, {"id": 3, "name": "Мозоли и натоптыши", "desc": "Безболезненное удаление", "price": "цена по телефону"}, {"id": 4, "name": "Маникюр", "desc": "Классический / мужской", "price": "цена по телефону"}, {"id": 5, "name": "Педикюр классический", "desc": "SPA-уход за стопами", "price": "цена по телефону"}];
+var MASTERS=[{"id": 1, "name": "Анна Работалова", "role": "Подолог"}, {"id": 2, "name": "Дарья", "role": "Мастер маникюра"}, {"id": 0, "name": "Любой мастер", "role": "Кто свободен раньше"}];
+var HOURS={open:10,close:20};
+var DAYS_OFF=[3, 4, 5, 6];
+var state={svc:null,master:null,day:null,slot:null};
+function hash(s){var h=0;for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0}return Math.abs(h*2654435761)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function days(){var out=[],d=new Date();for(var i=1;i<=10;i++){var t=new Date(d);t.setDate(d.getDate()+i);out.push(t)}return out}
+function fmtDay(d){var m=['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];var w=['вс','пн','вт','ср','чт','пт','сб'];return{num:d.getDate(),mon:m[d.getMonth()],wd:w[d.getDay()],off:DAYS_OFF.indexOf(d.getDay())>=0,iso:d.toISOString().slice(0,10)}}
+function slotsFor(dayIso,master){var out=[];for(var h=HOURS.open;h<HOURS.close;h++){var t=('0'+h).slice(-2)+':00';out.push({t:t,busy:(hash(dayIso+t+(master||''))%10)<3})}return out}
+function show(n){
+  for(var i=1;i<=5;i++){document.getElementById('bk-step-'+i).hidden=(i!==n)}
+  document.querySelectorAll('.bk-step-dot').forEach(function(sp){sp.classList.toggle('is-on',+sp.dataset.s<=Math.min(n,4))});
+}
+var bkSvcList=document.getElementById('bkSvcList');
+bkSvcList.innerHTML=SERVICES.map(function(s){
+  return '<button class="bk-svc" data-id="'+s.id+'">'+esc(s.name)+'<small>'+esc(s.desc)+' - '+esc(s.price)+'</small></button>';
+}).join('');
+bkSvcList.querySelectorAll('.bk-svc').forEach(function(b){
+  b.onclick=function(){
+    bkSvcList.querySelectorAll('.bk-svc').forEach(function(x){x.classList.remove('sel')});
+    b.classList.add('sel');
+    state.svc=SERVICES.filter(function(s){return s.id==b.dataset.id})[0];
+    renderMasters();show(2);
+  };
+});
+function renderMasters(){
+  var el=document.getElementById('bkMasterList');
+  el.innerHTML=MASTERS.map(function(m){
+    return '<button class="bk-master'+(state.master&&state.master.id===m.id?' sel':'')+'" data-id="'+m.id+'"><b>'+esc(m.name)+'</b><small>'+esc(m.role)+'</small></button>';
+  }).join('');
+  el.querySelectorAll('.bk-master').forEach(function(b){
+    b.onclick=function(){
+      state.master=MASTERS.filter(function(m){return m.id==b.dataset.id})[0];
+      state.slot=null;
+      renderDays();show(3);
+    };
+  });
+}
+function renderDays(){
+  var ds=days().map(fmtDay);
+  var el=document.getElementById('bkDayList');
+  el.innerHTML=ds.map(function(d,i){
+    return '<button class="bk-day'+(state.day&&state.day.iso===d.iso?' sel':'')+(d.off?' is-busy':'')+'" data-i="'+i+'" '+(d.off?'disabled style="opacity:.4"':'')+'>'+d.num+' '+d.mon+'<small>'+d.wd+'</small></button>';
+  }).join('');
+  el.querySelectorAll('.bk-day').forEach(function(b){
+    b.onclick=function(){state.day=ds[+b.dataset.i];state.slot=null;renderSlots()};
+  });
+  renderSlots();
+}
+function renderSlots(){
+  var w=document.getElementById('bkSlotsWrap');
+  if(!state.day){w.innerHTML='<p style="text-align:center;color:var(--ink-soft)">Выберите день</p>';return}
+  var free=0;
+  var sl=slotsFor(state.day.iso,state.master&&state.master.name).map(function(s){
+    if(!s.busy)free++;
+    return '<button class="bk-slot'+(s.busy?' is-busy':'')+(state.slot===s.t?' sel':'')+'" data-t="'+s.t+'" '+(s.busy?'disabled':'')+'>'+s.t+'</button>';
+  }).join('');
+  w.innerHTML='<p style="text-align:center;font-size:14px;color:var(--ink-soft);margin-bottom:12px">Свободно '+free+' из '+(HOURS.close-HOURS.open)+'</p><div class="bk-slots">'+sl+'</div>';
+  w.querySelectorAll('.bk-slot').forEach(function(b){
+    b.onclick=function(){
+      state.slot=b.dataset.t;
+      w.querySelectorAll('.bk-slot').forEach(function(x){x.classList.remove('sel')});
+      b.classList.add('sel');
+      setTimeout(showSummary,250);
+    };
+  });
+}
+function showSummary(){
+  var s=document.getElementById('bkSummary');
+  var svc=state.svc?state.svc.name:'-';
+  var mst=state.master?state.master.name:'Любой мастер';
+  var day=state.day?state.day.num+' '+state.day.mon:'-';
+  s.innerHTML='<b>'+esc(svc)+'</b>'+esc(mst)+' - '+esc(day)+' в '+esc(state.slot||'-')+'<br><small style="color:var(--ink-soft)">Цену подтвердим при звонке</small>';
+  show(4);
+}
+document.getElementById('bkBack2').onclick=function(){show(1)};
+document.getElementById('bkBack3').onclick=function(){show(2)};
+document.getElementById('bkBack4').onclick=function(){show(3)};
+document.getElementById('bkConfirm').onclick=function(){
+  var name=document.getElementById('bkName').value.trim();
+  var ph=document.getElementById('bkPhone').value.trim();
+  if(!name){document.getElementById('bkName').focus();return}
+  if(ph.replace(/\D/g,'').length<10){document.getElementById('bkPhone').focus();return}
+  document.getElementById('bkDoneText').textContent=name+', ждём вас '+(state.day?state.day.num+' '+state.day.mon:'')+' в '+(state.slot||'')+'. Перезвоним на '+ph+' для подтверждения.';
+  show(5);
+};
+document.getElementById('bkAgain').onclick=function(){
+  state={svc:null,master:null,day:null,slot:null};
+  document.getElementById('bkName').value='';document.getElementById('bkPhone').value='';
+  bkSvcList.querySelectorAll('.bk-svc').forEach(function(x){x.classList.remove('sel')});
+  show(1);
+};
+</script>
+</body>
+</html>
